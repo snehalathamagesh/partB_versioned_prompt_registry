@@ -1,0 +1,16 @@
+models:
+- name: Qwen/Qwen2.5-1.5B-Instruct
+  family: Qwen
+  quantization: FP16
+  hardware: NVIDIA T4 16GB
+  seed: 42
+- name: deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B
+  family: DeepSeek
+  quantization: FP16
+  hardware: NVIDIA T4 16GB
+  seed: 42
+- name: openai/gpt-oss-20b
+  family: gpt-oss-20b
+  quantization: INT4-NF4 / T4-Guarded
+  hardware: NVIDIA T4 16GB
+  seed: 42
